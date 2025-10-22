@@ -1,0 +1,27 @@
+#merah {color: rgb(109, 109, 255);}
+.biru {color: chocolate;}
+h3, p {color: cornflowerblue;  
+text-align: center;
+}
+body {background-color: rgb(253, 248, 248);}
+h1 {color: rgb(114, 31, 42);
+text-align: center;
+}
+hr {
+border-width: 10px;
+border-style: solid;
+border-color: rgb(45, 0, 168);
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+.dongeng {background-color: rgb(45, 121, 188);
+    color: aliceblue;
+height: 200px;
+width: 200px;
+padding: 20px;
+margin: 20px;
+}
